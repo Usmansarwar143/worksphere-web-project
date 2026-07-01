@@ -1,0 +1,25 @@
+2026-06-10 00:57:50.498 +05:00 [INF] Database created successfully
+2026-06-10 00:57:51.675 +05:00 [INF] Skills seeded successfully
+2026-06-10 00:57:53.233 +05:00 [INF] Sample users seeded successfully
+2026-06-10 00:57:53.516 +05:00 [INF] Sample jobs seeded successfully
+2026-06-10 00:57:53.529 +05:00 [INF] Resume Screening API started successfully on []
+2026-06-10 01:03:31.087 +05:00 [INF] User logged in: recruiter@demo.com
+2026-06-10 01:07:44.100 +05:00 [INF] User logged in: candidate@demo.com
+2026-06-10 01:08:08.233 +05:00 [INF] Resume file saved for user "62bb213c-c1ff-40b9-8afd-5e57ecaeac0f": 62bb213c-c1ff-40b9-8afd-5e57ecaeac0f_f69b047bff76416db89e5f6277ca0b8a.pdf
+2026-06-10 01:08:11.159 +05:00 [INF] Parsing PDF with 1 pages
+2026-06-10 01:08:11.414 +05:00 [WRN] No text could be extracted from PDF: E:\Web_Project\ResumeScreening\src\ResumeScreening.API\Uploads\Resumes\62bb213c-c1ff-40b9-8afd-5e57ecaeac0f_f69b047bff76416db89e5f6277ca0b8a.pdf
+2026-06-10 01:08:11.420 +05:00 [INF] Extracted 79 characters from resume
+2026-06-10 01:08:11.459 +05:00 [INF] Extracted 0 skills from text of 79 characters
+2026-06-10 01:08:11.461 +05:00 [INF] Extracted 0 skills from resume
+2026-06-10 01:08:22.072 +05:00 [INF] Match calculated: Resume="540d8550-352c-459d-bd21-b996d4e419f4", Job="5d26cdee-a264-4fb1-8714-2b375c5b8faa", Score=20.00, Matched=0, Missing=7
+2026-06-10 01:08:22.201 +05:00 [INF] Application submitted: Candidate="62bb213c-c1ff-40b9-8afd-5e57ecaeac0f", Job="5d26cdee-a264-4fb1-8714-2b375c5b8faa", Score=20.00
+2026-06-10 01:08:33.977 +05:00 [INF] User logged in: recruiter@demo.com
+2026-06-10 01:08:56.577 +05:00 [INF] User logged in: candidate@demo.com
+2026-06-10 01:09:12.867 +05:00 [INF] Match calculated: Resume="540d8550-352c-459d-bd21-b996d4e419f4", Job="bf299b9d-2e66-44bd-9726-f4b666d1eec8", Score=10.00, Matched=0, Missing=8
+2026-06-10 01:09:12.872 +05:00 [INF] Application submitted: Candidate="62bb213c-c1ff-40b9-8afd-5e57ecaeac0f", Job="bf299b9d-2e66-44bd-9726-f4b666d1eec8", Score=10.00
+2026-06-10 01:09:23.552 +05:00 [INF] Match calculated: Resume="540d8550-352c-459d-bd21-b996d4e419f4", Job="ad9de364-37cd-4a51-95e7-17b1ce302dc8", Score=20.00, Matched=0, Missing=7
+2026-06-10 01:09:23.559 +05:00 [INF] Application submitted: Candidate="62bb213c-c1ff-40b9-8afd-5e57ecaeac0f", Job="ad9de364-37cd-4a51-95e7-17b1ce302dc8", Score=20.00
+2026-06-10 01:09:29.442 +05:00 [INF] Match calculated: Resume="540d8550-352c-459d-bd21-b996d4e419f4", Job="5530b08f-953c-4b06-b784-1dbff7319a94", Score=10.00, Matched=0, Missing=8
+2026-06-10 01:09:29.448 +05:00 [INF] Application submitted: Candidate="62bb213c-c1ff-40b9-8afd-5e57ecaeac0f", Job="5530b08f-953c-4b06-b784-1dbff7319a94", Score=10.00
+2026-06-10 01:09:37.797 +05:00 [INF] User logged in: recruiter@demo.com
+2026-06-10 01:10:54.974 +05:00 [INF] User registered: muhammadusman.becsef22@iba-suk.edu.pk as "Candidate"

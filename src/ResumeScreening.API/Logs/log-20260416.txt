@@ -1,0 +1,5 @@
+2026-04-16 23:29:02.562 +05:00 [INF] Database migrated successfully
+2026-04-16 23:29:04.241 +05:00 [INF] Skills seeded successfully
+2026-04-16 23:29:05.587 +05:00 [INF] Sample users seeded successfully
+2026-04-16 23:29:06.115 +05:00 [INF] Sample jobs seeded successfully
+2026-04-16 23:29:06.125 +05:00 [INF] Resume Screening API started successfully on []

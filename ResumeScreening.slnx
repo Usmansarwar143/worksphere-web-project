@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ResumeScreening.API/ResumeScreening.API.csproj" />
+    <Project Path="src/ResumeScreening.Application/ResumeScreening.Application.csproj" />
+    <Project Path="src/ResumeScreening.Domain/ResumeScreening.Domain.csproj" />
+    <Project Path="src/ResumeScreening.Infrastructure/ResumeScreening.Infrastructure.csproj" />
+  </Folder>
+</Solution>

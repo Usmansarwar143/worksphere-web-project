@@ -1,0 +1,17 @@
+2026-04-17 00:29:08.602 +05:00 [INF] Database migrated successfully
+2026-04-17 00:29:11.257 +05:00 [INF] Resume Screening API started successfully on []
+2026-04-17 01:05:38.935 +05:00 [INF] Database migrated successfully
+2026-04-17 01:05:41.039 +05:00 [INF] Resume Screening API started successfully on []
+2026-04-17 01:10:19.688 +05:00 [INF] User logged in: recruiter@demo.com
+2026-04-17 01:10:53.176 +05:00 [INF] User logged in: candidate@demo.com
+2026-04-17 01:11:25.142 +05:00 [INF] Resume file saved for user "eb736808-8120-46a1-ad0d-5eeeaf300067": eb736808-8120-46a1-ad0d-5eeeaf300067_efaf624c70b44a41aa87e2c8e4102e2c.pdf
+2026-04-17 01:11:27.658 +05:00 [INF] Parsing PDF with 1 pages
+2026-04-17 01:11:28.975 +05:00 [INF] Successfully extracted 2693 characters from PDF
+2026-04-17 01:11:28.991 +05:00 [INF] Extracted 2693 characters from resume
+2026-04-17 01:11:29.122 +05:00 [INF] Extracted 10 skills from text of 2693 characters
+2026-04-17 01:11:29.136 +05:00 [INF] Extracted 10 skills from resume
+2026-04-17 01:11:50.990 +05:00 [INF] Match calculated: Resume="044e8b8f-232e-4884-88a0-5697a43868b6", Job="e3fb22b6-eb23-4422-9400-62064f212e47", Score=10.00, Matched=0, Missing=8
+2026-04-17 01:11:51.375 +05:00 [INF] Application submitted: Candidate="eb736808-8120-46a1-ad0d-5eeeaf300067", Job="e3fb22b6-eb23-4422-9400-62064f212e47", Score=10.00
+2026-04-17 01:12:05.741 +05:00 [INF] User logged in: recruiter@demo.com
+2026-04-17 01:12:44.115 +05:00 [INF] Application "a0803cb3-b2af-47d3-ae8a-90a045a5afb1" status updated to "Shortlisted"
+2026-04-17 01:12:54.603 +05:00 [INF] User logged in: candidate@demo.com

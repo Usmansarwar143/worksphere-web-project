@@ -1,0 +1,4 @@
+2026-04-30 20:02:04.082 +05:00 [INF] Database migrated successfully
+2026-04-30 20:02:04.579 +05:00 [INF] Resume Screening API started successfully on []
+2026-04-30 20:06:33.957 +05:00 [INF] User logged in: recruiter@demo.com
+2026-04-30 20:06:47.624 +05:00 [INF] User logged in: candidate@demo.com

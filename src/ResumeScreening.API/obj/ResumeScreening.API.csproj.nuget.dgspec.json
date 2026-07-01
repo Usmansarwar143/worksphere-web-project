@@ -1,0 +1,343 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.API\\ResumeScreening.API.csproj": {}
+  },
+  "projects": {
+    "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.API\\ResumeScreening.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.API\\ResumeScreening.API.csproj",
+        "projectName": "ResumeScreening.API",
+        "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.API\\ResumeScreening.API.csproj",
+        "packagesPath": "C:\\Users\\Usman Sarwar\\.nuget\\packages\\",
+        "outputPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Usman Sarwar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj": {
+                "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj"
+              },
+              "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Infrastructure\\ResumeScreening.Infrastructure.csproj": {
+                "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Infrastructure\\ResumeScreening.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.24, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[5.0.1, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj",
+        "projectName": "ResumeScreening.Application",
+        "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj",
+        "packagesPath": "C:\\Users\\Usman Sarwar\\.nuget\\packages\\",
+        "outputPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Usman Sarwar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj": {
+                "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj",
+        "projectName": "ResumeScreening.Domain",
+        "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj",
+        "packagesPath": "C:\\Users\\Usman Sarwar\\.nuget\\packages\\",
+        "outputPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Usman Sarwar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Infrastructure\\ResumeScreening.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Infrastructure\\ResumeScreening.Infrastructure.csproj",
+        "projectName": "ResumeScreening.Infrastructure",
+        "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Infrastructure\\ResumeScreening.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Usman Sarwar\\.nuget\\packages\\",
+        "outputPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Usman Sarwar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj": {
+                "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Application\\ResumeScreening.Application.csproj"
+              },
+              "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj": {
+                "projectPath": "E:\\Web_Project\\ResumeScreening\\src\\ResumeScreening.Domain\\ResumeScreening.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "PdfPig": {
+              "target": "Package",
+              "version": "[0.1.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

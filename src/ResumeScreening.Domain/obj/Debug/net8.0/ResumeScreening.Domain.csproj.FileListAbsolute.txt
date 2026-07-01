@@ -1,0 +1,11 @@
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\bin\Debug\net8.0\ResumeScreening.Domain.deps.json
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\bin\Debug\net8.0\ResumeScreening.Domain.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\bin\Debug\net8.0\ResumeScreening.Domain.pdb
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ResumeScreening.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ResumeScreening.Domain.AssemblyInfoInputs.cache
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ResumeScreening.Domain.AssemblyInfo.cs
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ResumeScreening.Domain.csproj.CoreCompileInputs.cache
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ResumeScreening.Domain.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\refint\ResumeScreening.Domain.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ResumeScreening.Domain.pdb
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Domain\obj\Debug\net8.0\ref\ResumeScreening.Domain.dll

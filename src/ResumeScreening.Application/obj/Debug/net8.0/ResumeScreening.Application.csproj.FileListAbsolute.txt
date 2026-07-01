@@ -1,0 +1,15 @@
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.csproj.AssemblyReference.cache
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.AssemblyInfoInputs.cache
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.AssemblyInfo.cs
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.csproj.CoreCompileInputs.cache
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\bin\Debug\net8.0\ResumeScreening.Application.deps.json
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\bin\Debug\net8.0\ResumeScreening.Application.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\bin\Debug\net8.0\ResumeScreening.Application.pdb
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\bin\Debug\net8.0\ResumeScreening.Domain.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\bin\Debug\net8.0\ResumeScreening.Domain.pdb
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeSc.A0B1B025.Up2Date
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\refint\ResumeScreening.Application.dll
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ResumeScreening.Application.pdb
+E:\Web_Project\ResumeScreening\src\ResumeScreening.Application\obj\Debug\net8.0\ref\ResumeScreening.Application.dll

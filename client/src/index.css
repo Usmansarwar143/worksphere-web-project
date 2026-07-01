@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-textMain antialiased font-sans m-0 p-0;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-lg font-medium transition-colors hover:bg-primaryHover disabled:opacity-50 disabled:cursor-not-allowed shadow-[0_4px_14px_0_theme('colors.primary/40%')] hover:shadow-[0_6px_20px_theme('colors.primary/30%')];
+  }
+  
+  .btn-secondary {
+    @apply bg-surface/50 backdrop-blur-md border border-border/50 text-textMain px-4 py-2 rounded-lg font-medium transition-all hover:bg-surface hover:border-primaryHover disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .card {
+    @apply bg-surface/60 backdrop-blur-xl border border-white/40 rounded-2xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.06)];
+  }
+
+  .input-field {
+    @apply w-full bg-surface/40 backdrop-blur-sm border border-border/60 rounded-lg px-4 py-2 text-textMain placeholder-textMuted focus:outline-none focus:ring-2 focus:ring-primary focus:bg-surface/80 transition-all shadow-inner;
+  }
+  
+  .glass-panel {
+    @apply bg-surface/60 backdrop-blur-md border border-white/50 rounded-2xl shadow-[0_8px_32px_rgb(0,0,0,0.08)];
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: theme('colors.background');
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme('colors.border');
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: theme('colors.textMuted');
+}

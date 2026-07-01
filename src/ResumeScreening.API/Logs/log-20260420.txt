@@ -1,0 +1,11 @@
+2026-04-20 09:12:02.546 +05:00 [INF] Database migrated successfully
+2026-04-20 09:12:05.182 +05:00 [INF] Resume Screening API started successfully on []
+2026-04-20 09:28:00.694 +05:00 [INF] User logged in: candidate@demo.com
+2026-04-20 09:35:09.565 +05:00 [INF] User logged in: recruiter@demo.com
+2026-04-20 09:45:54.391 +05:00 [INF] Job created: Laravel Engineer by recruiter "6e89304a-432d-4bf3-a06d-e1d4e11c0547"
+2026-04-20 09:46:12.464 +05:00 [INF] User logged in: candidate@demo.com
+2026-04-20 09:46:41.914 +05:00 [INF] Match calculated: Resume="044e8b8f-232e-4884-88a0-5697a43868b6", Job="ccce8a87-cc03-4a09-8d1a-ef62a85a8165", Score=10.00, Matched=0, Missing=2
+2026-04-20 09:46:41.978 +05:00 [INF] Application submitted: Candidate="eb736808-8120-46a1-ad0d-5eeeaf300067", Job="ccce8a87-cc03-4a09-8d1a-ef62a85a8165", Score=10.00
+2026-04-20 09:46:59.217 +05:00 [INF] User logged in: recruiter@demo.com
+2026-04-20 09:47:20.838 +05:00 [INF] Application "30cf4f42-d7be-4915-958f-8ad807c76196" status updated to "Rejected"
+2026-04-20 09:47:30.104 +05:00 [INF] User logged in: candidate@demo.com
